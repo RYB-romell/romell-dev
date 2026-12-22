@@ -1,15 +1,15 @@
 import { useEffect, useState } from 'react'
 import { Navbar } from './components/Navbar'
 import { Footer } from './components/Footer'
+import { Hero } from './components/Hero'
+import { AboutSection } from './components/AboutSection'
 
 type Theme = 'light' | 'dark'
 
 const sections = [
-  { id: 'projects', label: 'Projects', phase: 'Phase 3' },
+  { id: 'projects', label: 'Projects', phase: 'Phase 4' },
   { id: 'experience', label: 'Experience', phase: 'Phase 4' },
   { id: 'skills', label: 'Skills', phase: 'Phase 4' },
-  { id: 'about', label: 'About', phase: 'Phase 4' },
-  { id: 'contact', label: 'Contact', phase: 'Phase 4' },
 ] as const
 
 function App() {
@@ -32,21 +32,9 @@ function App() {
       <Navbar theme={theme} onToggleTheme={toggleTheme} />
 
       <main>
-        <section className="mx-auto flex max-w-6xl px-5 py-16 sm:px-8 sm:py-24">
-          <div className="max-w-3xl">
-            <p className="mb-5 font-mono text-xs font-medium uppercase tracking-[0.18em] text-accent">
-              Design system preview
-            </p>
-            <h1 className="m-0 text-4xl font-bold tracking-tight sm:text-5xl">
-              Romell.dev
-            </h1>
-            <p className="mt-5 max-w-2xl text-lg leading-8 text-muted">
-              Warm editorial engineering meets a restrained portfolio shell.
-            </p>
-          </div>
-        </section>
+        <Hero />
 
-        <div className="mx-auto max-w-6xl px-5 pb-16 sm:px-8 sm:pb-24">
+        <div className="mx-auto max-w-6xl px-5 sm:px-8">
           {sections.map(({ id, label, phase }) => (
             <section
               key={id}
@@ -61,6 +49,22 @@ function App() {
               </div>
             </section>
           ))}
+        </div>
+
+        <AboutSection />
+
+        <div className="mx-auto max-w-6xl px-5 sm:px-8">
+          <section
+            id="contact"
+            className="border-t border-border py-10 sm:py-14"
+          >
+            <div className="flex items-center justify-between gap-4">
+              <h2 className="m-0 text-2xl font-semibold tracking-tight">Contact</h2>
+              <span className="rounded-full border border-border bg-surface px-3 py-1 font-mono text-xs text-muted">
+                Phase 4 placeholder
+              </span>
+            </div>
+          </section>
         </div>
       </main>
 
