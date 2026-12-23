@@ -6,6 +6,7 @@ import { Navbar } from './components/Navbar'
 import { HomePage } from './pages/HomePage'
 import { ProjectDetailPage } from './pages/ProjectDetailPage'
 import { ProjectsPage } from './pages/ProjectsPage'
+import { ResumePage } from './pages/ResumePage'
 import { useLanguage } from './i18n/useLanguage'
 
 type Theme = 'light' | 'dark'
@@ -62,6 +63,7 @@ function App() {
         <Route path="/" element={<HomePage onOpenCommandPalette={openPalette} />} />
         <Route path="/projects" element={<ProjectsPage />} />
         <Route path="/projects/:slug" element={<ProjectDetailPage />} />
+        <Route path="/resume" element={<ResumePage />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
 

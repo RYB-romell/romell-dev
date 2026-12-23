@@ -97,6 +97,7 @@ export function CommandPalette({
     const navigation = [
       { id: 'home', label: t.navigation.home, category: t.commandPalette.label, to: '/' },
       { id: 'projects', label: t.navigation.projects, category: t.commandPalette.label, to: '/projects' },
+      { id: 'resume', label: t.navigation.resume, category: t.commandPalette.label, to: '/resume' },
       ...projects.map((project) => ({
         id: project.slug,
         label: project.localized.title[lang],

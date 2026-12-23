@@ -78,14 +78,23 @@ export function ProjectsPage() {
                   <a
                     href={project.demoUrl}
                     target="_blank"
-                    rel="noreferrer"
+                    rel="noopener noreferrer"
                     className="inline-flex items-center gap-1 text-xs font-semibold text-muted no-underline hover:text-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
                   >
                     {t.buttons.liveDemo}
                     <ArrowUpRight size={13} />
                   </a>
                 )}
-                {!project.repoUrl && (
+                {project.repoUrl ? (
+                  <a
+                    href={project.repoUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex h-10 items-center rounded-xl border border-border px-3.5 text-xs font-semibold text-ink no-underline hover:border-accent hover:text-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                  >
+                    GitHub
+                  </a>
+                ) : (
                   <span className="font-mono text-[9px] text-muted">{t.buttons.repoSoon}</span>
                 )}
               </div>

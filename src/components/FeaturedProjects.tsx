@@ -37,10 +37,7 @@ export function FeaturedProjects() {
                 index === 0 ? 'lg:col-span-2' : ''
               }`}
             >
-              <ProjectPreview
-                project={project}
-                className={index === 0 ? 'aspect-[16/7]' : 'aspect-[16/10]'}
-              />
+              <ProjectPreview project={project} />
               <div className="flex flex-1 flex-col pt-5">
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <span className="font-mono text-[10px] text-accent">{project.localized.status[lang]}</span>
@@ -78,7 +75,7 @@ export function FeaturedProjects() {
                     <a
                       href={project.demoUrl}
                       target="_blank"
-                      rel="noreferrer"
+                      rel="noopener noreferrer"
                       className="inline-flex h-10 items-center gap-1.5 text-xs font-semibold text-muted no-underline hover:text-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
                     >
                       {t.buttons.liveDemo}
@@ -89,8 +86,8 @@ export function FeaturedProjects() {
                     <a
                       href={project.repoUrl}
                       target="_blank"
-                      rel="noreferrer"
-                      className="text-xs font-semibold text-muted no-underline hover:text-accent"
+                      rel="noopener noreferrer"
+                      className="inline-flex h-10 items-center rounded-lg border border-border px-3.5 text-xs font-semibold text-ink no-underline hover:border-accent hover:text-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
                     >
                       GitHub
                     </a>

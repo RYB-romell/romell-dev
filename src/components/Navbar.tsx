@@ -17,6 +17,7 @@ export function Navbar({ theme, onToggleTheme, onOpenCommandPalette }: NavbarPro
 
   const links = [
     [t.navigation.projects, '/projects'],
+    [t.navigation.resume, '/resume'],
     [t.navigation.experience, '/#experience'],
     [t.navigation.skills, '/#skills'],
     [t.sections.credentials, '/#credentials'],

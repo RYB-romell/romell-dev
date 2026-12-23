@@ -41,13 +41,13 @@ export function ProjectDetailPage() {
         <p className="mt-4 mb-0 max-w-3xl text-base leading-7 text-muted">{project.localized.summary[lang]}</p>
         <div className="mt-5 flex flex-wrap gap-3">
           {project.demoUrl && (
-            <a href={project.demoUrl} target="_blank" rel="noreferrer" className="inline-flex h-11 items-center gap-2 rounded-xl bg-accent px-4 text-sm font-semibold text-white no-underline hover:bg-accent-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+            <a href={project.demoUrl} target="_blank" rel="noopener noreferrer" className="inline-flex h-11 items-center gap-2 rounded-xl bg-accent px-4 text-sm font-semibold text-white no-underline hover:bg-accent-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
               {t.buttons.liveDemo}
               <ArrowUpRight size={15} />
             </a>
           )}
           {project.repoUrl ? (
-            <a href={project.repoUrl} target="_blank" rel="noreferrer" className="inline-flex h-11 items-center rounded-xl border border-border px-4 text-sm font-semibold text-ink no-underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+            <a href={project.repoUrl} target="_blank" rel="noopener noreferrer" className="inline-flex h-11 items-center rounded-xl border border-border px-4 text-sm font-semibold text-ink no-underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
               GitHub
             </a>
           ) : (
