@@ -25,7 +25,7 @@ This document separates confirmed facts from information that still requires use
 
 Do not add phone numbers, alternate emails, booking links, or unconfirmed social profiles.
 
-## Confirmed Experience - Details Need Confirmation
+## Confirmed Experience
 
 ### TELNET
 
@@ -35,15 +35,12 @@ Do not add phone numbers, alternate emails, booking links, or unconfirmed social
 - Duration: 8 weeks
 - Technologies: Flutter, Dart, Firebase, Firestore, Firebase Authentication
 
-Before publishing:
+Confirmed contribution summary:
 
-- `[NEEDS CONFIRMATION]` Specific contributions and responsibilities
-- `[NEEDS CONFIRMATION]` Features implemented
-- `[NEEDS CONFIRMATION]` Team and ownership structure
-- `[NEEDS CONFIRMATION]` Whether the work reached production or a publicly usable deployment
-- `[NEEDS CONFIRMATION]` Whether the internship record may be linked to a public project or repository
-
-Copy must not imply sole authorship or production deployment.
+- Built an independent cross-platform mobile application in Flutter and Dart with Firebase Authentication, Cloud Firestore real-time CRUD, and responsive Android/iOS navigation.
+- Developed a React + Firebase social feed application with Google OAuth sign-in, real-time Firestore listeners, and follow/profile workflows.
+- Implemented database-driven PHP with PDO and MySQL, hashed authentication, session control, and admin CRUD dashboards.
+- Integrated external REST APIs and browser APIs in responsive frontend utilities.
 
 ## Candidate Projects
 
@@ -132,3 +129,30 @@ Cloud and DevOps must not list AWS, Docker, Kubernetes, Linux, or CI/CD as estab
 - TELNET-specific contributions
 - Confirmed skill and proficiency tiers
 - Project screenshots or other approved media, if desired
+
+## Phase 4 Verified Project and Skills Data
+
+The following replaces the earlier candidate-level placeholders for the seven showcased projects:
+
+### Featured Projects
+
+- BlockCred: completed and deployed; live demo at https://blockcred-certificate-verification.vercel.app
+- UB Smart Campus Navigator: completed and deployed; live demo at https://smart-campus-navigator-six.vercel.app
+- Cameroon Coast Illegal Fishing & Fish-Abundance System: completed ML analysis; no demo link published
+
+Repository URLs for all projects remain `[NEEDS CONFIRMATION]`. Do not infer or publish a repository URL.
+
+### Archive Projects
+
+- Cameroon Malnutrition Risk Analysis & Prediction
+- TELNET Service Companion App
+- Twitter-Style Social Media App
+- Student Management System & CMS
+
+### Skills
+
+Neutral proficiency labels are limited to `Used in projects` and `Familiar`. Cloud and DevOps remain in a separate `Currently Exploring` block:
+
+- Cloud Architecture (AWS)
+- Linux & DevOps Automation
+- TypeScript Full-Stack Workflows
