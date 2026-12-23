@@ -23,7 +23,7 @@ export function ProjectsSection() {
             <button
               type="button"
               onClick={() => setShowArchive(false)}
-              className={`rounded px-3 py-2 font-mono text-xs transition-colors ${
+              className={`rounded px-3 py-2 font-mono text-xs transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
                 !showArchive
                   ? 'bg-card text-ink shadow-sm'
                   : 'text-muted hover:text-ink'
@@ -35,7 +35,7 @@ export function ProjectsSection() {
             <button
               type="button"
               onClick={() => setShowArchive(true)}
-              className={`rounded px-3 py-2 font-mono text-xs transition-colors ${
+              className={`rounded px-3 py-2 font-mono text-xs transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
                 showArchive
                   ? 'bg-card text-ink shadow-sm'
                   : 'text-muted hover:text-ink'
@@ -87,7 +87,7 @@ export function ProjectsSection() {
                     href={project.demoUrl}
                     target="_blank"
                     rel="noreferrer"
-                    className="inline-flex h-10 items-center rounded-md bg-accent px-3.5 text-xs font-semibold text-white no-underline transition-colors hover:bg-accent-hover"
+                    className="inline-flex h-10 items-center rounded-md bg-accent px-3.5 text-xs font-semibold text-white no-underline transition-colors hover:bg-accent-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-card"
                   >
                     Live Demo
                   </a>
@@ -95,7 +95,7 @@ export function ProjectsSection() {
                 <button
                   type="button"
                   onClick={() => setSelectedProject(project)}
-                  className="inline-flex h-10 items-center rounded-md border border-border px-3.5 text-xs font-semibold text-ink transition-colors hover:border-accent hover:text-accent"
+                  className="inline-flex h-10 items-center rounded-md border border-border px-3.5 text-xs font-semibold text-ink transition-colors hover:border-accent hover:text-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
                 >
                   View Details
                 </button>
@@ -104,7 +104,7 @@ export function ProjectsSection() {
                     href={project.repoUrl}
                     target="_blank"
                     rel="noreferrer"
-                    className="inline-flex h-10 items-center rounded-md border border-border px-3.5 text-xs font-semibold text-ink no-underline"
+                    className="inline-flex h-10 items-center rounded-md border border-border px-3.5 text-xs font-semibold text-ink no-underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
                   >
                     GitHub
                   </a>

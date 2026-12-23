@@ -11,6 +11,9 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
 
   useEffect(() => {
     const previousOverflow = document.body.style.overflow
+    const previouslyFocused = document.activeElement instanceof HTMLElement
+      ? document.activeElement
+      : null
     document.body.style.overflow = 'hidden'
     closeButtonRef.current?.focus()
 
@@ -22,6 +25,7 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
     return () => {
       document.body.style.overflow = previousOverflow
       window.removeEventListener('keydown', handleKeyDown)
+      previouslyFocused?.focus()
     }
   }, [onClose])
 
@@ -106,7 +110,7 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
               href={project.demoUrl}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex h-11 items-center rounded-md bg-accent px-4 text-sm font-semibold text-white no-underline transition-colors hover:bg-accent-hover"
+              className="inline-flex h-11 items-center rounded-md bg-accent px-4 text-sm font-semibold text-white no-underline transition-colors hover:bg-accent-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-card"
             >
               Live Demo
             </a>
@@ -116,7 +120,7 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
               href={project.repoUrl}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex h-11 items-center rounded-md border border-border px-4 text-sm font-semibold text-ink no-underline"
+              className="inline-flex h-11 items-center rounded-md border border-border px-4 text-sm font-semibold text-ink no-underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
             >
               GitHub Repository
             </a>
